@@ -9,7 +9,7 @@ import { Badge } from "@/components/ui/badge";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { Button } from "@/components/ui/button";
 
-const STORAGE_KEY = 'vajra_threat_logs';
+const STORAGE_KEY = 'sleath_threat_logs';
 const MAX_STORED = 500;
 
 const ThreatFeed = () => {

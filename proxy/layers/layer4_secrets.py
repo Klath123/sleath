@@ -7,16 +7,7 @@ SECRET_PATTERNS = {
     "aws_access_key":   r"AKIA[0-9A-Z]{16}",
     "aws_secret_key":   r"(?<![A-Za-z0-9/+=])[A-Za-z0-9/+=]{40}(?![A-Za-z0-9/+=])",
     "github_token":     r"ghp_[a-zA-Z0-9]{36}",
-    "github_app":       r"ghs_[a-zA-Z0-9]{36}",
-    "stripe_live":      r"sk_live_[0-9a-zA-Z]{24,}",
-    "stripe_test":      r"sk_test_[0-9a-zA-Z]{24,}",
-    "twilio_key":       r"SK[a-z0-9]{32}",
-    "sendgrid_key":     r"SG\.[a-zA-Z0-9\-_]{22}\.[a-zA-Z0-9\-_]{43}",
-    "jwt_token":        r"eyJ[A-Za-z0-9\-_=]+\.[A-Za-z0-9\-_=]+\.?[A-Za-z0-9\-_.+/=]*",
-    "private_key":      r"-----BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY-----",
-    "generic_secret":   r"(?i)(secret_key|api_secret|client_secret|auth_token)\s*[=:]\s*['\"]?[a-zA-Z0-9!@#$%^&*\-_]{16,}",
-    "generic_password": r"(?i)(password|passwd|pwd)\s*[=:]\s*['\"][^'\"]{8,}['\"]",
-    "database_url":     r"(postgres|mysql|mongodb|redis):\/\/[^\s\"']+:[^\s\"']+@",
+    "github_app":       ",
 }
 
 

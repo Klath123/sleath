@@ -1,3 +1,4 @@
+import { api } from '../lib/api';
 import React, { useState, useEffect, useRef } from 'react';
 import {
   Eye, Terminal, Activity, Database, Trash2, RefreshCw
@@ -9,7 +10,7 @@ import { Badge } from "@/components/ui/badge";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { Button } from "@/components/ui/button";
 
-const STORAGE_KEY = 'sleath_threat_logs';
+const STORAGE_KEY = 'vajra_threat_logs';
 const MAX_STORED = 500;
 
 const ThreatFeed = () => {
@@ -32,7 +33,7 @@ const ThreatFeed = () => {
 
   // ── SSE Stream ──
   useEffect(() => {
-    const eventSource = new EventSource('http://localhost:8000/logs/stream');
+    const eventSource = api.stream('/logs/stream');
 
     eventSource.onopen = () => setConnectionStatus('live');
 

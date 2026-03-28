@@ -1,3 +1,4 @@
+import { api } from '../lib/api';
 import React, { useState, useEffect } from 'react';
 import { 
   History, 
@@ -38,7 +39,8 @@ const ForensicAudit = () => {
   const fetchLogs = async () => {
     setLoading(true);
     try {
-      let url = `http://localhost:8000/logs?limit=${filter.limit}`;
+      const base = import.meta.env.VITE_PROXY_URL || 'http://localhost:8000';
+      let url = `${base}/logs?limit=${filter.limit}`;
       if (filter.blocked_only === "true") url += "&blocked_only=true";
       if (filter.layer !== "all") url += `&layer=${filter.layer}`;
       

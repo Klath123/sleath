@@ -1,5 +1,6 @@
-# VAJRA — Secure LLM Proxy
+# SLEATH — Secure LLM Proxy
 
+Video:- 
 A 4-layer security proxy that sits between your application and the Gemini API. Every request flows through injection detection, semantic analysis, policy enforcement, and output filtering before it ever reaches the model.
 
 ## Architecture

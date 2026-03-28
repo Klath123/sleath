@@ -1,3 +1,4 @@
+import { api } from '../lib/api';
 import React, { useState, useEffect } from 'react';
 import { 
   Settings2, 
@@ -25,7 +26,7 @@ const SystemConfig = () => {
 
   const fetchConfig = async () => {
     try {
-      const res = await fetch('http://localhost:8000/layers');
+      const res = await api.get('/layers');
       const data = await res.json();
       console.log("Fetched config:", data);
       setPipeline(data.pipeline || []);
@@ -39,7 +40,7 @@ const SystemConfig = () => {
     setIsReloading(true);
     setReloadResult(null);
     try {
-      const res = await fetch('http://localhost:8000/admin/reload', { method: 'POST' });
+      const res = await api.post('/admin/reload', {});
       const data = await res.json();
       console.log("Reload result:", data);
       setReloadResult(data);

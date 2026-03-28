@@ -1,3 +1,4 @@
+import { api } from '../lib/api';
 import React, { useState, useEffect } from 'react';
 import {
   Shield, Clock, AlertTriangle, CheckCircle2, XCircle,
@@ -43,8 +44,8 @@ const CommandCenter = () => {
     const fetchData = async () => {
       try {
         const [mRes, hRes] = await Promise.all([
-          fetch('http://localhost:8000/metrics'),
-          fetch('http://localhost:8000/health'),
+          api.get('/metrics'),
+          api.get('/health'),
         ]);
         const metricsData = await mRes.json();
         const healthData = await hRes.json();

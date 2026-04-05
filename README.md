@@ -1,6 +1,5 @@
 # SLEATH — Secure LLM Proxy
 
-Video:-
 
 A 3-layer security proxy that sits between your application and the Gemini API. Every request flows through injection detection and semantic analysis before reaching the model, and through output filtering before the response reaches the client.
 
